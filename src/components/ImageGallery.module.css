@@ -1,0 +1,21 @@
+.gallery {
+  list-style: none;
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 10px;
+  align-items: stretch;
+  padding: 10px;
+  margin: 0;
+  max-width: 1000px;
+  width: 100%;
+  justify-content: center;
+}
+
+.imageItem {
+  aspect-ratio: 4 / 3;
+  cursor: zoom-in;
+  transition: transform 0.3s ease;
+  &:hover {
+    transform: scale(1.01);
+  }
+}
